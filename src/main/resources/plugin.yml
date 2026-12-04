@@ -1,0 +1,15 @@
+name: MaceUp
+version: 1.0.0
+main: kr.maceup.MaceUp
+api-version: '1.21'
+commands:
+  game:
+    description: 게임 시작/종료
+    usage: /game <start|test|skip|stop>
+    permission: maceup.admin
+  mace:
+    description: 메이스 선택/테스트
+    usage: /mace <menu|give 닉네임 단계(0~13)>
+permissions:
+  maceup.admin:
+    default: op
